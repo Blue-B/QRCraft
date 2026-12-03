@@ -47,7 +47,7 @@ QRCraft automatically fetches website favicons and embeds them as logos in the c
 
 ### Prerequisites
 
-- Node.js 18 or higher
+- Node.js 22.18.0 or higher
 - npm, yarn, pnpm, or bun
 
 ### Installation
